@@ -1,3 +1,21 @@
+<!-- ATTRIBUTION NOTICE -->
+> ## 🌍 Hebrew-localized fork · גרסה מתורגמת לעברית
+>
+> **English:** This repository is a **Hebrew localization** of the original
+> **[MoneyPrinterTurbo by Harry (harry0703)](https://github.com/harry0703/MoneyPrinterTurbo)**.
+> All credit for the application belongs to the original author and its contributors.
+> It is redistributed under the original **MIT License** (see [`LICENSE`](LICENSE)).
+> This fork only **adds a Hebrew UI translation and right-to-left (BiDi) subtitle support** —
+> see [`HEBREW_SUPPORT.md`](HEBREW_SUPPORT.md). Please ⭐ and support the
+> [original project](https://github.com/harry0703/MoneyPrinterTurbo).
+>
+> **עברית:** ריפו זה הוא **גרסה מתורגמת לעברית** של הפרויקט המקורי
+> **[MoneyPrinterTurbo מאת Harry](https://github.com/harry0703/MoneyPrinterTurbo)**.
+> כל הקרדיט על האפליקציה שייך ליוצר המקורי ולתורמים. מופץ תחת רישיון **MIT** המקורי.
+> הפורק מוסיף **אך ורק** ממשק בעברית ותמיכת כתוביות מימין-לשמאל. תנו ⭐ למקור! 🙏
+
+---
+
 <div align="center">
 <h1 align="center">MoneyPrinterTurbo 💸</h1>
 
