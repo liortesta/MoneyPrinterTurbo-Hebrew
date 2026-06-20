@@ -1,5 +1,7 @@
 # Hebrew Support (עברית)
 
+![Hebrew WebUI screenshot](docs/webui-hebrew.png)
+
 This is a fork of [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)
 with added Hebrew language support. All credit for the core application goes to the
 upstream project and its contributors (see `LICENSE`).
